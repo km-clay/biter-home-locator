@@ -1,0 +1,9 @@
+{
+	"name": "biter-home-locator",
+	"version": "0.1.2",
+	"title": "Biter Home Locator",
+	"author": "pagedMov",
+	"factorio_version": "2.0",
+	"dependencies": ["base >= 2.0"],
+	"description": "Draws an arrow to a biter's spawn location when hovering over it. Pings the spawn location on the map when clicking on it."
+}
